@@ -1,0 +1,5 @@
+install next 
+install shadcn ui
+
+Header
+Hero Section    

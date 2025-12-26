@@ -1,0 +1,17 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Course {
+  id         Int    @id @default(autoincrement())
+  imageUrl   String
+  title      String
+  desc       String
+  detailsUrl String
+  takeUrl    String
+}
